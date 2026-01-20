@@ -117,6 +117,42 @@
       "date": "2025-12-10T16:30:00.000Z",
       "coverImage": "https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg",
       "content": "Ethics form the backbone of trust in financial systems. With increased automation and complex instruments, ethical judgment plays a crucial role in decision-making. Short-term gains achieved through unethical practices often lead to long-term damage.\n\nProfessionals must prioritize transparency, integrity, and accountability. Strong ethical frameworks protect not only clients but also the credibility of the profession.\n\nIn an era of rapid change, ethics remain a constant guiding principle."
+    },
+    {
+      "id": "47b4",
+      "title": "Future of Fintech",
+      "category": [
+        "Tech"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services",
+      "content": "Full blog content...",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "date": "2026-01-19T11:18:42.586Z"
+    },
+    {
+      "id": "2216",
+      "title": "Future of Fintech",
+      "category": [
+        "TECH"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services.",
+      "content": "Fintech is changing how we build, deliver, and audit financial services...\\n\\nSecond paragraph here...\"",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "date": "2026-01-19T11:25:43.714Z"
+    },
+    {
+      "id": "9a82",
+      "title": "Future of BlockChain",
+      "category": [
+        "Finanace"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services and what it means for the accounting profession",
+      "content": "Fintech is no longer a buzzword—it is a structural shift in how financial services operate. Technologies such as artificial intelligence, blockchain, and cloud computing are redefining payments, lending, auditing, and compliance. AI-driven analytics now automate tasks that once required teams of accountants, enabling faster insights and fewer errors. Blockchain, on the other hand, introduces transparency and immutability, reducing fraud and improving trust in financial records.",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "date": "2026-01-19T11:41:22.324Z",
+      "tags": [
+        "blockChain"
+      ]
     }
   ]
 }
